@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WinFormsApp1/WindowsForms.csproj" />
+  <Project Path="WinFormsHelpers/WinFormsHelpers.csproj" />
+</Solution>

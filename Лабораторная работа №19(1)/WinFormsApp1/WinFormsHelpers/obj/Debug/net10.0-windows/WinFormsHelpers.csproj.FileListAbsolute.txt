@@ -1,0 +1,11 @@
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\bin\Debug\net10.0-windows\WinFormsHelpers.deps.json
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\bin\Debug\net10.0-windows\WinFormsHelpers.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\bin\Debug\net10.0-windows\WinFormsHelpers.pdb
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.AssemblyInfoInputs.cache
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.AssemblyInfo.cs
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.csproj.CoreCompileInputs.cache
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\refint\WinFormsHelpers.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\WinFormsHelpers.pdb
+C:\Users\221\Students\RPO-65\Лабораторная работа №19(1)\WinFormsApp1\WinFormsHelpers\obj\Debug\net10.0-windows\ref\WinFormsHelpers.dll
