@@ -1,0 +1,14 @@
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\bin\Debug\net10.0\Task_5.1-5.5.exe
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\bin\Debug\net10.0\Task_5.1-5.5.deps.json
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\bin\Debug\net10.0\Task_5.1-5.5.runtimeconfig.json
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\bin\Debug\net10.0\Task_5.1-5.5.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\bin\Debug\net10.0\Task_5.1-5.5.pdb
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.AssemblyInfoInputs.cache
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.AssemblyInfo.cs
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.csproj.CoreCompileInputs.cache
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\refint\Task_5.1-5.5.dll
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.pdb
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\Task_5.1-5.5.genruntimeconfig.cache
+C:\Users\221\Students\RPO-65\Лабораторная работа №19\LabWork19\Task_5.2\obj\Debug\net10.0\ref\Task_5.1-5.5.dll
